@@ -52,6 +52,7 @@ Ayala-717eab/
 ├── run.sh          # Script para levantar frontend y backend
 └── README.md
 ```
+
 ## Instalación
 
 - Clonar el repositorio:
@@ -72,26 +73,27 @@ Ayala-717eab/
 - Frontend disponible en: http://localhost:5173
 - Backend disponible en: http://localhost:3000
 
-
 ## Funcionalidades principales:
- -Crear notas
- -Listar notas
- -Eliminar notas
- -Persistencia de datos
- -Comunicación frontend ↔ backend mediante API REST
 
- ## notas:
-  - El frontend utiliza un proxy configurado en Vite para redirigir las peticiones /api al backend.
-  - El proyecto está pensado para ejecutarse en entorno de desarrollo local.
-```
+-Crear notas
+-Listar notas
+-Eliminar notas
+-Persistencia de datos
+-Comunicación frontend ↔ backend mediante API REST
+
+## notas:
+
+- El frontend utiliza un proxy configurado en Vite para redirigir las peticiones /api al backend.
+- El proyecto está pensado para ejecutarse en entorno de desarrollo local.
+
 # Notes App – Full Stack
 
 Full stack application for notes management.
 
 The project is composed of:
 
-- **Frontend** developed with React + Vite + TypeScript  
-- **Backend** developed with NestJS + TypeORM  
+- **Frontend** developed with React + Vite + TypeScript
+- **Backend** developed with NestJS + TypeORM
 - Communication through a REST API
 
 ---
@@ -138,6 +140,7 @@ Ayala-717eab/
 ├── run.sh          # Script to start frontend and backend
 └── README.md
 ```
+
 ## Installation
 
 - Clone the repository:
@@ -158,14 +161,15 @@ Ayala-717eab/
 - Frontend available at: http://localhost:5173
 - Backend available at: http://localhost:3000
 
-
 ## Main Features:
- -Create notes
- -List notes
- -Delete notes
- -Data persistence
- -Frontend ↔ Backend communication via REST API
 
- ## Notes:
-  - The frontend uses a proxy configured in Vite to redirect /api requests to the backend.
-  - The project is intended to run in a local development environment.
+-Create notes
+-List notes
+-Delete notes
+-Data persistence
+-Frontend ↔ Backend communication via REST API
+
+## Notes:
+
+- The frontend uses a proxy configured in Vite to redirect /api requests to the backend.
+- The project is intended to run in a local development environment.
